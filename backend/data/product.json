@@ -1,0 +1,106 @@
+[
+  {
+    "name": "DSLR Camera Canon EOS 1500D",
+    "price": 35999,
+    "description": "24.1 MP DSLR camera with WiFi, Full HD video recording, and 18-55mm lens.",
+    "ratings": 4.6,
+    "images": [
+      {
+        "public_id": "products/camera_01",
+        "url": "https://example.com/images/camera1.jpg"
+      }
+    ],
+    "category": "Cameras",
+    "seller": "Canon Official Store",
+    "stock": 45,
+    "numberofreviews": 3,
+    "reviews": [
+      { "name": "Amit", "rating": 5, "comment": "Excellent camera for beginners." },
+      { "name": "Neha", "rating": 4, "comment": "Picture quality is great." },
+      { "name": "Rohit", "rating": 5, "comment": "Worth the price." }
+    ],
+    "createdat": "2024-11-20T08:15:00.000Z"
+  },
+  {
+    "name": "Apple MacBook Air M1",
+    "price": 89999,
+    "description": "Apple M1 chip with 8GB RAM, 256GB SSD, and Retina display.",
+    "ratings": 4.8,
+    "images": [
+      {
+        "public_id": "products/laptop_01",
+        "url": "https://example.com/images/macbook.jpg"
+      }
+    ],
+    "category": "Laptop",
+    "seller": "Apple Store",
+    "stock": 30,
+    "numberofreviews": 2,
+    "reviews": [
+      { "name": "Sahil", "rating": 5, "comment": "Super fast and battery life is amazing." },
+      { "name": "Priya", "rating": 5, "comment": "Best laptop for developers." }
+    ],
+    "createdat": "2024-12-05T12:45:00.000Z"
+  },
+  {
+    "name": "Men's Sports Running Shoes",
+    "price": 2999,
+    "description": "Lightweight and comfortable running shoes for daily workouts.",
+    "ratings": 4.2,
+    "images": [
+      {
+        "public_id": "products/shoes_01",
+        "url": "https://example.com/images/shoes.jpg"
+      }
+    ],
+    "category": "Clothes/Shoes",
+    "seller": "Nike India",
+    "stock": 150,
+    "numberofreviews": 1,
+    "reviews": [
+      { "name": "Karan", "rating": 4, "comment": "Good comfort and grip." }
+    ],
+    "createdat": "2024-10-18T09:00:00.000Z"
+  },
+  {
+    "name": "Smart LED TV 43 Inch",
+    "price": 32999,
+    "description": "43-inch Full HD Smart LED TV with built-in streaming apps.",
+    "ratings": 4.4,
+    "images": [
+      {
+        "public_id": "products/tv_01",
+        "url": "https://example.com/images/tv.jpg"
+      }
+    ],
+    "category": "Electronics",
+    "seller": "Samsung India",
+    "stock": 60,
+    "numberofreviews": 2,
+    "reviews": [
+      { "name": "Vikas", "rating": 4, "comment": "Great picture quality." },
+      { "name": "Meena", "rating": 5, "comment": "Value for money." }
+    ],
+    "createdat": "2024-09-25T14:20:00.000Z"
+  },
+  {
+    "name": "Organic Protein Powder",
+    "price": 1999,
+    "description": "Plant-based organic protein powder for muscle recovery.",
+    "ratings": 4.1,
+    "images": [
+      {
+        "public_id": "products/food_01",
+        "url": "https://example.com/images/protein.jpg"
+      }
+    ],
+    "category": "Food",
+    "seller": "HealthNut Store",
+    "stock": 200,
+    "numberofreviews": 1,
+    "reviews": [
+      { "name": "Arjun", "rating": 4, "comment": "Good taste and easy to digest." }
+    ],
+    "createdat": "2024-08-30T11:10:00.000Z"
+  }
+]
